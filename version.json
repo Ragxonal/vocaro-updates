@@ -1,6 +1,6 @@
 {
- "versionCode": 16,
- "version": "build 16",
- "notes": "Vocaro: new brand, Material-style navigation, Teams-style camera and an update check",
+ "versionCode": 17,
+ "version": "build 17",
+ "notes": "Build 17: lessons (fill the gap, tap to listen, word tiles), Arabic voice for translations, 243 questions, 733 natural voice clips",
  "url": "https://github.com/Ragxonal/meeting-mentor/releases/latest"
 }
