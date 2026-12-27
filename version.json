@@ -1,6 +1,7 @@
 {
- "versionCode": 17,
- "version": "build 17",
- "notes": "Build 17: lessons (fill the gap, tap to listen, word tiles), Arabic voice for translations, 243 questions, 733 natural voice clips",
+ "versionCode": 18,
+ "version": "build 18",
+ "notes": "Build 18: check for updates on every open and on return, with a clear update dialog and Arabic notes",
+ "notes_ar": "يتحقق التطبيق من التحديثات في كل مرة تفتحه، ويعرض نافذة واضحة عند وجود إصدار جديد.",
  "url": "https://github.com/Ragxonal/meeting-mentor/releases/latest"
 }
