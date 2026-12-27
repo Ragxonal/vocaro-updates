@@ -1,7 +1,7 @@
 {
- "versionCode": 18,
- "version": "build 18",
- "notes": "Build 18: check for updates on every open and on return, with a clear update dialog and Arabic notes",
- "notes_ar": "يتحقق التطبيق من التحديثات في كل مرة تفتحه، ويعرض نافذة واضحة عند وجود إصدار جديد.",
+ "versionCode": 19,
+ "version": "build 19",
+ "notes": "Live coach while you speak: grammar fixes, say-next hints, pace and pause tips, every second",
+ "notes_ar": "مدرب مباشر أثناء حديثك: يصحّح أخطاءك كل ثانية ويقترح ما تقوله بعد ذلك، مع نصائح للسرعة والوقفات.",
  "url": "https://github.com/Ragxonal/meeting-mentor/releases/latest"
 }
