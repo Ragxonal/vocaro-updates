@@ -1,7 +1,7 @@
 {
- "versionCode": 19,
- "version": "build 19",
- "notes": "Live coach while you speak: grammar fixes, say-next hints, pace and pause tips, every second",
- "notes_ar": "مدرب مباشر أثناء حديثك: يصحّح أخطاءك كل ثانية ويقترح ما تقوله بعد ذلك، مع نصائح للسرعة والوقفات.",
+ "versionCode": 20,
+ "version": "build 20",
+ "notes": "Answer builder (STAR and more), offline follow-up questions, listen back and redo your answer",
+ "notes_ar": "بناء الإجابة خطوة بخطوة (STAR وغيرها)، وأسئلة متابعة عن إجابتك بدون إنترنت، واستمع لإجابتك وأعدها.",
  "url": "https://github.com/Ragxonal/vocaro-updates/raw/main/vocaro.apk"
 }
