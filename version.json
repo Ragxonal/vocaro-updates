@@ -1,7 +1,7 @@
 {
  "versionCode": 22,
  "version": "build 22",
- "notes": "",
- "notes_ar": "ألوان جديدة، وجملة متصلة تتبع صوتك، وأزرار لا تختفي، وتلميحات للتنقل، وإجابات تناسب كل سؤال.",
+ "notes": "Natural Arabic voice for Arabic lines, new colours, a prompter that follows your voice, answers that fit each question",
+ "notes_ar": "صوت عربي طبيعي للجمل العربية، وألوان جديدة، وجملة تتبع صوتك، وإجابات تناسب كل سؤال.",
  "url": "https://github.com/Ragxonal/vocaro-updates/raw/main/vocaro.apk"
 }
