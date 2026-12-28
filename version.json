@@ -1,7 +1,7 @@
 {
- "versionCode": 20,
- "version": "build 20",
- "notes": "Answer builder (STAR and more), offline follow-up questions, listen back and redo your answer",
- "notes_ar": "بناء الإجابة خطوة بخطوة (STAR وغيرها)، وأسئلة متابعة عن إجابتك بدون إنترنت، واستمع لإجابتك وأعدها.",
+ "versionCode": 21,
+ "version": "build 21",
+ "notes": "New colours, a prompter that follows your voice, answers that fit each question, hints and clearer navigation",
+ "notes_ar": "ألوان جديدة، وجملة متصلة تتبع صوتك، وأزرار لا تختفي، وتلميحات للتنقل، وإجابات تناسب كل سؤال.",
  "url": "https://github.com/Ragxonal/vocaro-updates/raw/main/vocaro.apk"
 }
