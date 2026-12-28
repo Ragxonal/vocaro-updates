@@ -1,7 +1,7 @@
 {
- "versionCode": 21,
- "version": "build 21",
- "notes": "New colours, a prompter that follows your voice, answers that fit each question, hints and clearer navigation",
+ "versionCode": 22,
+ "version": "build 22",
+ "notes": "",
  "notes_ar": "ألوان جديدة، وجملة متصلة تتبع صوتك، وأزرار لا تختفي، وتلميحات للتنقل، وإجابات تناسب كل سؤال.",
  "url": "https://github.com/Ragxonal/vocaro-updates/raw/main/vocaro.apk"
 }
