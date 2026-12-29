@@ -1,7 +1,7 @@
 {
- "versionCode": 23,
- "version": "build 23",
- "notes": "Arabic version fully in Arabic, with one consistent natural Arabic voice",
- "notes_ar": "النسخة العربية بالعربي: الزملاء والمحاورون يتكلمون بالعربية فقط، وأجزاء الإجابة ومعاني الجمل بالعربية، وصوت عربي واحد ثابت.",
+ "versionCode": 24,
+ "version": "build 24",
+ "notes": "Today's practice plan, key points after each answer, trend of last sessions",
+ "notes_ar": "تدريب اليوم في المقابلات: مقابلة قصيرة من 3 أسئلة ثم تحسين أضعف إجابة. بعد كل إجابة ترى الأجزاء التي غطيتها والتي نسيتها. وفي التقدّم رسم صغير لكلمات الحشو والس",
  "url": "https://github.com/Ragxonal/vocaro-updates/raw/main/vocaro.apk"
 }
