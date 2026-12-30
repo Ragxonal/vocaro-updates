@@ -2,6 +2,6 @@
  "versionCode": 25,
  "version": "build 25",
  "notes": "Panel roles with their own follow-ups, job ad match, three-part interview score card",
- "notes_ar": "مقابلة اللجنة: كل عضو يسأل عن موضوعه. الصق إعلان وظيفة لتأتي أسئلته أولًا وترى مهاراته بعد كل إجابة. وفي النهاية تقييم من ثلاثة أجزاء مع نصيحة لكل جزء.",
+ "notes_ar": "مقابلة اللجنة: كل عضو يسأل عن موضوعه، ومطابقة إعلان الوظيفة، وتقييم من ثلاثة أجزاء في نهاية المقابلة.",
  "url": "https://github.com/Ragxonal/vocaro-updates/raw/main/vocaro.apk"
 }
