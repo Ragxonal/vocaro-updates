@@ -1,7 +1,7 @@
 {
- "versionCode": 25,
- "version": "build 25",
- "notes": "Panel roles with their own follow-ups, job ad match, three-part interview score card",
- "notes_ar": "مقابلة اللجنة: كل عضو يسأل عن موضوعه، ومطابقة إعلان الوظيفة، وتقييم من ثلاثة أجزاء في نهاية المقابلة.",
+ "versionCode": 26,
+ "version": "build 26",
+ "notes": "Check that each answer answers the question; long review text no longer overlaps",
+ "notes_ar": "بعد كل إجابة يتأكد التطبيق إنك جاوبت على السؤال نفسه. وإصلاح نص الإجابة الطويل اللي كان بيدخل على السطر اللي تحته.",
  "url": "https://github.com/Ragxonal/vocaro-updates/raw/main/vocaro.apk"
 }
